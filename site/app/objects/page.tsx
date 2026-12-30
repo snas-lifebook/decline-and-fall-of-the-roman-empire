@@ -1,4 +1,4 @@
-import { Stack, Grid, Heading, Text, Divider, ClickableCard } from '@astryxdesign/core'
+import { Stack, Heading, Text, Divider, List, ListItem } from '@astryxdesign/core'
 import { Shell } from '../../components/Shell'
 import { ENTITY_TYPES, loadEntities, type Entity } from '../../lib/ontology'
 import { TYPE_KO } from '../../lib/export/table'
@@ -7,7 +7,7 @@ import { pageMeta } from '../../lib/meta'
 /**
  * 찾아보기 랜딩 — 목록이지 설명 페이지가 아니다(`/start`와 같은 규율).
  *
- * 카드 설명은 타입의 정의가 아니라 **무엇이 거기 들어 있나**로 쓴다. "person 타입"은
+ * 줄 설명은 타입의 정의가 아니라 **무엇이 거기 들어 있나**로 쓴다. "person 타입"은
  * 아무에게도 아무것도 알려주지 않는다.
  */
 
@@ -44,26 +44,17 @@ export default function Objects() {
 
       <Divider />
 
-      <Grid columns={{ minWidth: 240 }} gap={3}>
+      <List density="spacious" hasDividers className="wrap-list">
         {COUNTS.map(({ type, count }) => (
-          <ClickableCard
+          <ListItem
             key={type}
             href={`/objects/${type}`}
-            label={`${TYPE_KO[type]} ${count}개`}
-            padding={4}
-          >
-            <Stack direction="vertical" gap={0.5}>
-              <Heading level={2}>{TYPE_KO[type]}</Heading>
-              <Text size="sm" color="secondary">
-                {count}개
-              </Text>
-              <Text size="sm" color="secondary">
-                {TYPE_DESC[type]}
-              </Text>
-            </Stack>
-          </ClickableCard>
+            label={TYPE_KO[type]}
+            description={TYPE_DESC[type]}
+            endContent={<Text color="secondary">{count}개</Text>}
+          />
         ))}
-      </Grid>
+      </List>
 
       {/* 집중해서 읽기에서 나가는 길. 사연은 `app/objects/[type]/[slug]/page.tsx`에 적었다 */}
     </Shell>

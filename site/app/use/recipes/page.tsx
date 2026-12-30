@@ -104,7 +104,7 @@ function sections(): DocSection[] {
           </Text>
           <Text>
             맡은 포인트의 표를 받아 범위를 잡고 → 본문을 복사해 대본 초안을 만들고 → 헷갈리는
-            인물이 나오면 객체 페이지로 갈라 보고 → 의심되는 서술은 사료와 대조합니다.
+            인물이 나오면 인물 페이지로 갈라 보고 → 의심되는 서술은 사료와 대조합니다.
           </Text>
           <Text size="sm" color="secondary">
             <Link href="/use/pitfalls">그냥 시키면 틀리는 것</Link>을 먼저 훑어 두시면 어느 자리에서
@@ -125,7 +125,7 @@ export default function Recipes() {
       sections={sections()}
       intro={
         <Banner
-          status="info"
+          status="warning"
           title="자료를 붙여넣지 않으면 AI가 없는 내용을 만들어 냅니다"
           description="아래 사례는 모두 무엇을 붙여넣는지부터 적어 두었습니다. 붙여넣을 자료는 아래 세 가지 중 하나입니다."
         />

@@ -150,7 +150,7 @@ export default function About() {
           <Markdown>{intro}</Markdown>
           <p>
             지도로 보는 쪽은 <a href="https://snas-lifebook.github.io/chronoatlas/about.html" target="_blank" rel="noreferrer">크로노아틀라스</a>입니다.
-            같은 자료 한 벌을 쓰고, 객체 화면의 「지도에서 보기」로 건너갑니다(소개 영상도 그쪽에 있습니다).
+            같은 자료 한 벌을 쓰고, 인물·지명 화면의 「지도에서 보기」로 건너갑니다(소개 영상도 그쪽에 있습니다).
           </p>
         </>
       }

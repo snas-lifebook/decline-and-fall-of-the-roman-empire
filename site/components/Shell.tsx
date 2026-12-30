@@ -110,7 +110,14 @@ export function Shell({
       height="fill"
       topNav={
         <TopNav
-          heading={<TopNavHeading heading="로마쇠망사 자료실" headingHref="/" />}
+          heading={
+            <TopNavHeading
+              // eslint-disable-next-line @next/next/no-img-element -- 24px 마크 한 장
+              logo={<img src="/icons/mark.svg" alt="" width={24} height={24} />}
+              heading="로마쇠망사 자료실"
+              headingHref="/"
+            />
+          }
           startContent={
             /*
               왼쪽 목록 접기. **상단 바 왼쪽에 둔다** — 접는 대상 바로 위라 무엇을
