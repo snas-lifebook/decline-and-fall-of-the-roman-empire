@@ -2849,3 +2849,34 @@ html[data-recipe-filter='local'] section:has(.recipe-v2):not(:has(.recipe-v2[dat
 .wrap-list * {
   white-space: normal;
 }
+
+/* 목록 줄은 제목·구분선과 같은 왼쪽 선에 서고, 이름이 설명보다 굵다 */
+.wrap-list li {
+  padding-inline: 0;
+}
+.wrap-list li > a > span:first-child {
+  font-weight: 600;
+}
+
+/* 첫 화면의 초점은 큰 제목 하나다. 아래 카드 제목보다 가벼우면 안 된다 */
+.doc h1,
+h1 {
+  font-weight: 600;
+}
+
+/* 폰: 마크와 배율 숫자를 접어야 메뉴 단추가 화면 안에 남는다 */
+@media (max-width: 640px) {
+  .astryx-app-shell-header img[src='/icons/mark.svg'] {
+    display: none;
+  }
+}
+@media (max-width: 400px) {
+  .read-size > span {
+    display: none;
+  }
+}
+
+/* 「이 페이지 복사」 글자를 본문 왼쪽 선에 맞춘다(단추 안쪽 여백만큼 당긴다) */
+.copy-page:first-child {
+  margin-inline-start: -12px;
+}
