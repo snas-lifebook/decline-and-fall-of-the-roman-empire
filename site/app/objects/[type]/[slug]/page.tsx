@@ -164,7 +164,7 @@ export async function generateMetadata({
 }) {
   const { type, slug } = await params
   const e = BY_SLUG.get(`${type}/${decodeURIComponent(slug)}`)
-  if (!e) return pageMeta('객체')
+  if (!e) return pageMeta('항목')
   return pageMeta(`${e.name} (${TYPE_KO[e.type] ?? e.type})`, e.desc || undefined)
 }
 
@@ -237,7 +237,7 @@ export default async function ObjectPage({
   return (
     <Shell
       path={href}
-      where={`객체 ${e.name}`}
+      where={`항목 ${e.name}`}
       asideWidth={300}
       /*
         관계망은 날개다 (River 요청, 2026-08-16).
@@ -345,12 +345,12 @@ export default async function ObjectPage({
         */
         <Stack direction="vertical" gap={1} as="section" data-thin="1">
           <Text color="secondary">
-            이 객체는 아직 {e.desc ? '위의 한 줄 소개' : '이름과 등장 포인트'}뿐이에요. 포인트별 서술은
+            이 항목은 아직 {e.desc ? '위의 한 줄 소개' : '이름과 등장 포인트'}뿐이에요. 포인트별 서술은
             자료를 더 모으는 대로 채워요.
           </Text>
           {nbrs.length ? (
             <Text size="sm">
-              이어진 객체:{' '}
+              이어진 항목:{' '}
               {[...new Map(nbrs.map((n) => [n.ref.id, n.ref])).values()].slice(0, 6).map((r, i) => (
                 <span key={r.id}>
                   {i ? ' · ' : ''}

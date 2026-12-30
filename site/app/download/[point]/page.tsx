@@ -100,7 +100,7 @@ export default async function PointPage({ params }: { params: Promise<{ point: s
         dividers="grid"
         hasHover
         // 빈 표는 고장으로 보인다. 지금 데이터엔 없지만 말은 해둔다
-        emptyState={<Text color="secondary">이 포인트에는 아직 등록된 객체가 없습니다.</Text>}
+        emptyState={<Text color="secondary">이 포인트에는 아직 등록된 항목이 없습니다.</Text>}
       />
     </Shell>
   )

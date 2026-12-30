@@ -21,7 +21,7 @@ import { Button } from '@astryxdesign/core'
 
 type Mode = 'system' | 'light' | 'dark'
 
-const LABEL: Record<Mode, string> = { system: '시스템', light: '밝게', dark: '어둡게' }
+const LABEL: Record<Mode, string> = { system: '자동', light: '밝게', dark: '어둡게' }
 
 /**
  * 다음 상태. **고정 순서(system→light→dark)로 두면 헛클릭이 생긴다** —

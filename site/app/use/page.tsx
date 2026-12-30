@@ -1,4 +1,4 @@
-import { Stack, Grid, Heading, Text, Divider, Banner, ClickableCard } from '@astryxdesign/core'
+import { Stack, Heading, Text, Divider, Banner, List, ListItem } from '@astryxdesign/core'
 import { Shell } from '../../components/Shell'
 import { BookIcon, DocIcon, PresentIcon, SparkIcon, VerifyIcon } from '../../components/icons'
 import { navFind } from '../../lib/nav'
@@ -68,24 +68,18 @@ export default function Use() {
         description="「로마제국쇠망사 3번 포인트 정리해줘」라고만 물으면 그럴듯한 답이 나오지만 이 책 내용이 아닙니다. 먼저 자료를 붙여넣고 물어보세요."
       />
 
-      {/* 하위 다섯 장 = 이 화면의 전부. 아이콘 카드 한 벌로 세운다(중립 타일) */}
-      <Grid columns={{ minWidth: 260 }} gap={3}>
+      {/* 하위 다섯 장 = 이 화면의 전부 */}
+      <List density="spacious" hasDividers className="wrap-list">
         {cards.map((c) => (
-          <ClickableCard key={c.href} href={c.href} label={c.title} padding={4}>
-            <Stack direction="vertical" gap={1}>
-              <Stack direction="horizontal" gap={2} vAlign="center">
-                <span className="collection-mark collection-mark--plain">
-                  <c.Icon />
-                </span>
-                <Heading level={3}>{c.title}</Heading>
-              </Stack>
-              <Text size="sm" color="secondary">
-                {c.desc}
-              </Text>
-            </Stack>
-          </ClickableCard>
+          <ListItem
+            key={c.href}
+            href={c.href}
+            label={c.title}
+            description={c.desc}
+            startContent={<c.Icon />}
+          />
         ))}
-      </Grid>
+      </List>
     </Shell>
   )
 }

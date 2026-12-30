@@ -56,7 +56,7 @@ function sections(): DocSection[] {
               <ListItem
                 key={p.n}
                 label={`${two(p.n)} ${p.title}`}
-                description={`객체 ${p.count}개`}
+                description={`항목 ${p.count}개`}
                 href={`/download/${p.n}`}
               />
             ))}

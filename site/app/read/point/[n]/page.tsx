@@ -222,7 +222,7 @@ export default async function Point({ params }: { params: Promise<{ n: string }>
       */}
       {layout.tail.length ? (
         <div style={NARROW}>
-          <Collapsible defaultIsOpen={false} trigger="이 포인트의 등장 객체">
+          <Collapsible defaultIsOpen={false} trigger="이 포인트에 나오는 인물·지명">
             <Stack direction="vertical" gap={2}>
               {layout.tail.map((block, i) => (
                 // 제목 줄은 토글 이름이 이미 말하므로 빼고 목록만 낸다.

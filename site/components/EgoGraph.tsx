@@ -184,7 +184,7 @@ export function EgoGraph({ nodes, edges }: { nodes: GraphNode[]; edges: GraphEdg
         있어서 axe가 못 봤기 때문이지 멀쩡해서가 아니다.
       */
       role="group"
-      aria-label="이 객체와 이어진 것들의 관계 그림"
+      aria-label="이 항목과 이어진 것들의 관계 그림"
       // 끄는 중 커서는 CSS `:active`가 바꾼다. 여기서 ref를 읽으면 렌더 중 접근이 된다
       className="ego-graph"
       /*

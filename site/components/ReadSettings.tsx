@@ -308,7 +308,7 @@ export function ReadSettings() {
         */}
         <ToggleButtonGroup
           type="multiple"
-          label="옆에 세울 객체 종류"
+          label="옆에 세울 카드 종류"
           size="sm"
           value={cards}
           onChange={(next: string[]) => paint(KEY.cards, 'cards', next.join(' '))}
