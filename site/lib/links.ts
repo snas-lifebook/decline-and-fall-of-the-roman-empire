@@ -154,6 +154,13 @@ export const SITE_LINKS: SiteLink[] = [
     perSession: '02회차',
   },
   {
+    id: 'chronoatlas-p1517',
+    href: 'https://snas-lifebook.github.io/chronoatlas/?present=1&scene=p1517-adoption-97',
+    title: '포인트 15·16·17 지도 (네르바에서 데키우스까지)',
+    desc: '11월 8일 2팀 발표 「로마 식당」 순서대로 장면 다섯을 넘깁니다. 97년 입양에서 251년 아브리투스까지',
+    category: '발표',
+  },
+  {
     id: 'chronoatlas-04',
     href: 'https://snas-lifebook.github.io/chronoatlas/?present=1&scene=p1820-crisis-253',
     title: '04회차 지도 (발레리아누스에서 디오클레티아누스까지, 준비 중)',

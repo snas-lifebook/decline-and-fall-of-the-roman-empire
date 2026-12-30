@@ -59,7 +59,7 @@ const SECTIONS: { title: string; note?: string; ids: string[] }[] = [
   {
     title: '회차에 딸린 것',
     note: '회차마다 생기는 자리입니다. 최근 회차가 앞에 옵니다.',
-    ids: ['chronoatlas-04', 'chronoatlas-03', 'drive-03', 'game-02', 'chronoatlas-02', 'drive-02', 'campaign-01', 'drive-01'],
+    ids: ['chronoatlas-04', 'chronoatlas-p1517', 'chronoatlas-03', 'drive-03', 'game-02', 'chronoatlas-02', 'drive-02', 'campaign-01', 'drive-01'],
   },
   {
     title: '늘 쓰는 것',
